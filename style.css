@@ -461,3 +461,14 @@ section { position: relative; }
 .game:not(.vid-slut) .game-dock { padding: 0 9px; height: 52px; box-shadow: none; }
 @media (min-width: 1001px) { .phone { margin-top: -150px; align-self: start; } }
 @media (max-width: 640px) { .hero-title { line-height: 1; } }
+
+/* ---------- frågor och svar (They Ask, You Answer) ---------- */
+.faq { padding: clamp(90px, 11vw, 160px) 0; background: var(--cream); color: var(--ink); }
+.faq .sec-num { color: var(--blue); opacity: 1; }
+.faq-list { list-style: none; border-top: 2px solid var(--ink); }
+.faq-list a { display: grid; grid-template-columns: 160px 1fr; gap: 24px; align-items: baseline; padding: 22px 0; border-bottom: 2px solid var(--ink); text-decoration: none; font: 800 clamp(21px, 2.3vw, 30px)/1.15 var(--display); font-stretch: 90%; transition: color .18s var(--snap), padding .18s var(--snap); }
+.faq-list a span { font: 700 13px/1 var(--text); text-transform: uppercase; letter-spacing: .06em; color: var(--blue); }
+.faq-list a:hover { color: var(--blue); padding-left: 12px; }
+.faq-all { display: inline-flex; gap: 10px; align-items: center; margin-top: 32px; font-weight: 700; color: var(--blue); text-decoration: none; }
+.faq-all:hover { text-decoration: underline; }
+@media (max-width: 720px) { .faq-list a { grid-template-columns: 1fr; gap: 8px; } }

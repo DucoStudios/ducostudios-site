@@ -1,0 +1,44 @@
+/* Bloggen: kalkvit läsyta med bläck, samma typsnitt och raka hörn som startsidan. */
+body.b { background: var(--cream); color: var(--ink); }
+.b .nav { background: var(--blue); color: var(--cream); }
+.b-wrap { max-width: 760px; margin: 0 auto; padding: 0 var(--gut); }
+
+.b-topp, .b-art { padding: clamp(120px, 14vw, 170px) 0 clamp(48px, 6vw, 80px); }
+.b-meta { display: flex; gap: 10px; font-weight: 600; font-size: 15px; color: var(--blue); }
+.b-meta a { text-decoration: none; }
+.b-meta a:hover { text-decoration: underline; }
+.b-titel {
+  margin: 18px 0 22px;
+  font: 800 clamp(38px, 5.4vw, 64px)/1.02 var(--display);
+  font-stretch: 88%; letter-spacing: -.01em;
+}
+.b-ingress { font-size: clamp(19px, 1.8vw, 23px); line-height: 1.45; opacity: .86; }
+.b-av { margin-top: 26px; padding-top: 16px; border-top: 2px solid var(--ink); font-size: 15px; opacity: .7; }
+
+.b-text { margin-top: 44px; font-size: 18px; line-height: 1.68; }
+.b-text > * + * { margin-top: 1.05em; }
+.b-text h2 { margin-top: 2em; font: 800 clamp(26px, 2.8vw, 34px)/1.1 var(--display); font-stretch: 92%; }
+.b-text h3 { margin-top: 1.6em; font-size: 20px; font-weight: 700; }
+.b-text ul, .b-text ol { padding-left: 1.3em; }
+.b-text li + li { margin-top: .45em; }
+.b-text li::marker { color: var(--blue); font-weight: 700; }
+.b-text a { color: var(--blue); text-underline-offset: 3px; }
+.b-text blockquote { border-left: 6px solid var(--red); padding: 4px 0 4px 20px; font-size: 20px; font-weight: 600; }
+
+.b-cta { margin-top: 56px; padding: 32px; background: var(--blue); color: var(--cream); }
+.b-cta-h { font: 800 26px/1.1 var(--display); font-stretch: 92%; margin-bottom: 10px; }
+.b-cta .btn { margin-top: 22px; }
+
+.b-mer { padding: 0 0 clamp(80px, 10vw, 120px); }
+.b-mer h2 { font: 800 28px/1.1 var(--display); font-stretch: 92%; margin-bottom: 22px; padding-top: 40px; border-top: 2px solid var(--ink); }
+.b-lista { list-style: none; display: grid; gap: 14px; }
+.b-kort a { display: grid; gap: 6px; padding: 22px 24px; background: #fff8ea; border: 2px solid var(--ink); text-decoration: none; transition: transform .18s var(--snap), box-shadow .18s var(--snap); }
+.b-kort a:hover { transform: translate(-3px, -3px); box-shadow: 4px 4px 0 var(--blue); }
+.b-kat { font-size: 13px; font-weight: 700; text-transform: uppercase; letter-spacing: .06em; color: var(--red); filter: brightness(.8); }
+.b-kort strong { font: 800 23px/1.15 var(--display); font-stretch: 92%; }
+.b-ing { font-size: 16px; opacity: .8; }
+.b-fraga { margin-top: 32px; font-size: 16px; }
+.b-fraga a { color: var(--blue); }
+
+.b .foot { padding: 24px 0 48px; }
+.b .foot-legal { margin-top: 0; border-top: 0; color: var(--cream); }
