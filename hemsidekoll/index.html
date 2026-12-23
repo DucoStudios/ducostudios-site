@@ -1,0 +1,94 @@
+<!doctype html>
+<html lang="sv">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>Gratis hemsidekoll för hantverkare och byggföretag | Duco Studios</title>
+<meta name="description" content="Skriv in adressen till din hemsida så går jag igenom den och mejlar dig de fel jag hittar, i klartext. Gratis och utan förpliktelser.">
+<link rel="canonical" href="https://ducostudios.com/hemsidekoll/">
+<meta property="og:title" content="Gratis hemsidekoll | Duco Studios">
+<meta property="og:description" content="Skriv in adressen så mejlar jag dig felen jag hittar på din hemsida, i klartext.">
+<meta name="theme-color" content="#1737c4">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Crect width='32' height='32' rx='6' fill='%231737c4'/%3E%3C/svg%3E">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Archivo:wdth,wght@62..125,500..900&family=Schibsted+Grotesk:wght@400;500;600;700&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.2/css/all.min.css">
+<link rel="stylesheet" href="../style.css">
+<link rel="stylesheet" href="../blogg/blogg.css">
+<link rel="stylesheet" href="../guide/guide.css">
+</head>
+<body class="b">
+<a class="skip" href="#innehall">Hoppa till innehållet</a>
+<header class="nav solid" id="nav">
+  <a class="nav-logo" href="../" aria-label="Duco Studios, till startsidan"><img src="../bilder/logo.png" alt="Duco Studios" width="900" height="473"></a>
+  <nav class="nav-links" aria-label="Huvudmeny"><a href="../#pris">Pris</a><a href="../blogg/">Frågor och svar</a><a href="../guide/">Guide</a></nav>
+  <a class="nav-cta" href="#koll">Kolla min sida <span class="fa-solid fa-arrow-down" aria-hidden="true"></span></a>
+</header>
+<main id="innehall">
+<article class="b-art"><div class="b-wrap">
+  <p class="b-meta">Gratis hemsidekoll</p>
+  <h1 class="b-titel">Vad ser kunden när den hittar din hemsida?</h1>
+  <p class="b-av">David Bergqvist, Duco Studios.</p>
+  <div class="b-text">
+<p>De flesta som letar efter en hantverkare kollar firman i mobilen innan de ringer. Det är där små fel kostar jobb: en varning om att sidan inte är säker, text som blir pytteliten, ett telefonnummer man inte kan trycka på.</p>
+<p>Skriv in adressen till din sida, så går jag igenom den och mejlar dig det jag hittar. I klartext, utan tekniska ord, och med vad varje fel betyder för en kund.</p>
+<h2>Det här kontrollerar jag</h2>
+<ul>
+<li><strong>Säkerhet.</strong> Om webbläsaren skriver "Inte säker" eller varnar för certifikatet.</li>
+<li><strong>Mobilen.</strong> Om sidan går att läsa på en telefon, och hur lång tid den tar att visa.</li>
+<li><strong>Kontakt.</strong> Om man kan trycka på numret för att ringa och om det finns ett formulär.</li>
+<li><strong>Google.</strong> Vad sidan heter i sökresultaten.</li>
+<li><strong>Intrycket.</strong> Trasiga bilder, utfyllnadstext och ett gammalt årtal längst ner som får sidan att se övergiven ut.</li>
+</ul>
+<p>Hittar jag inget att anmärka på säger jag det. Du förbinder dig inte till något.</p>
+  </div>
+  <aside class="g-form" id="koll">
+  <h2>Kolla min hemsida</h2>
+  <p>Rapporten kommer till din e-post inom ett dygn, från mig personligen.</p>
+  <form id="kForm" novalidate>
+    <label>Hemsidans adress<input name="sajt" inputmode="url" autocomplete="url" placeholder="dinfirma.se" required></label>
+    <label>Namn<input name="namn" autocomplete="name" required></label>
+    <label>E-post<input name="email" type="email" autocomplete="email" required></label>
+    <label>Telefon (frivilligt)<input name="telefon" type="tel" autocomplete="tel"></label>
+    <input class="g-hp" name="webbplats" tabindex="-1" autocomplete="off" aria-hidden="true">
+    <label class="g-check"><input type="checkbox" name="samtycke" required> <span>Jag vill att David på Duco Studios mejlar mig rapporten och får höra av sig om den.</span></label>
+    <button class="btn btn-red" type="submit">Kolla min sida <span class="fa-solid fa-magnifying-glass" aria-hidden="true"></span></button>
+    <p class="g-fel" id="kFel" role="alert" hidden></p>
+  </form>
+  <div class="g-tack" id="kTack" hidden>
+    <p><strong>Tack.</strong> Jag går igenom <span id="kSajt"></span> och mejlar dig rapporten inom ett dygn.</p>
+    <p>Under tiden kan du läsa <a href="../guide/">guiden om vad en hemsida är värd för ett byggföretag</a>.</p>
+  </div>
+  <p class="g-liten">Uppgifterna används bara för att skicka rapporten och höra av oss om den. Du kan när som helst be oss ta bort dem genom att skriva till david@ducostudios.com.</p>
+</aside>
+</div></article>
+</main>
+<footer class="foot"><div class="wrap foot-legal">
+  <p>Duco Studios är nom commercial för David Bergqvist EI, SIREN 108 215 542, Languedoc, Frankrike.</p>
+  <p><a href="../">Till startsidan</a></p>
+</div></footer>
+<script>
+const f = document.getElementById('kForm'), fel = document.getElementById('kFel');
+const kod = new URLSearchParams(location.search).get('k') || 'webb';
+const doman = s => s.trim().toLowerCase().replace(/^https?:\/\//, '').replace(/^www\./, '').split(/[\/?#\s]/)[0];
+f.addEventListener('submit', async e => {
+  e.preventDefault(); fel.hidden = true;
+  const d = Object.fromEntries(new FormData(f));
+  const sajt = doman(d.sajt || '');
+  if (!/^[a-z0-9.-]+\.[a-z]{2,}$/.test(sajt)) { fel.textContent = 'Skriv adressen till sidan, till exempel dinfirma.se.'; fel.hidden = false; return; }
+  if (!f.samtycke.checked || !d.namn || !d.email) { fel.textContent = 'Fyll i namn och e-post och kryssa i rutan.'; fel.hidden = false; return; }
+  const knapp = f.querySelector('button'); knapp.disabled = true;
+  try {
+    const r = await fetch('https://portal.ducomaison.fr/api/list/subscribe', {
+      method: 'POST', headers: { 'Content-Type': 'application/json' },
+      body: JSON.stringify({ konto: 'webb', magnet: 'hemsidekoll', email: d.email, namn: d.namn, telefon: d.telefon || undefined,
+        meddelande: 'Sajt: ' + sajt + '. Samtycke: Jag vill att David på Duco Studios mejlar mig rapporten och får höra av sig om den.', kalla: 'hemsidekoll-' + kod, webbplats: d.webbplats || '' })
+    });
+    if (!r.ok) throw new Error((await r.json().catch(() => ({}))).error || 'Något gick fel.');
+    document.getElementById('kSajt').textContent = sajt;
+    f.hidden = true; document.getElementById('kTack').hidden = false;
+  } catch (x) { fel.textContent = x.message + ' Mejla adressen till david@ducostudios.com så kollar jag den ändå.'; fel.hidden = false; knapp.disabled = false; }
+});</script>
+</body>
+</html>
