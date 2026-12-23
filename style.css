@@ -484,3 +484,5 @@ section { position: relative; }
 .om-tel { display: inline-flex; gap: 12px; align-items: center; margin-top: 14px; padding: 16px 26px; background: var(--red); color: var(--ink); font: 800 clamp(20px, 2vw, 26px)/1 var(--display); text-decoration: none; }
 .om-tel:hover { background: var(--cream); }
 .contact-tel { display: table; margin-top: 22px; }
+.om-meriter { list-style: none; display: flex; flex-wrap: wrap; gap: 8px; margin: 22px 0 8px; padding: 0; }
+.om-meriter li { border: 2px solid var(--cream); padding: 7px 12px; font-weight: 700; font-size: 14px; }
