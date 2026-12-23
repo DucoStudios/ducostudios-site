@@ -472,3 +472,15 @@ section { position: relative; }
 .faq-all { display: inline-flex; gap: 10px; align-items: center; margin-top: 32px; font-weight: 700; color: var(--blue); text-decoration: none; }
 .faq-all:hover { text-decoration: underline; }
 @media (max-width: 720px) { .faq-list a { grid-template-columns: 1fr; gap: 8px; } }
+
+/* om David */
+.om { padding: clamp(90px, 11vw, 160px) 0; background: var(--blue); color: var(--cream); }
+.om-in { display: grid; gap: clamp(32px, 5vw, 72px); align-items: center; }
+@media (min-width: 900px) { .om-in { grid-template-columns: 5fr 7fr; } }
+.om-bild { margin: 0; }
+.om-bild img { display: block; width: 100%; height: auto; max-height: 640px; object-fit: cover; }
+.om-text .sec-title { margin: 14px 0 28px; }
+.om-text p:not(.sec-num) { font-size: clamp(17px, 1.4vw, 20px); line-height: 1.6; max-width: 620px; margin: 0 0 18px; }
+.om-tel { display: inline-flex; gap: 12px; align-items: center; margin-top: 14px; padding: 16px 26px; background: var(--red); color: var(--ink); font: 800 clamp(20px, 2vw, 26px)/1 var(--display); text-decoration: none; }
+.om-tel:hover { background: var(--cream); }
+.contact-tel { display: table; margin-top: 22px; }
