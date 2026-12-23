@@ -1,0 +1,19 @@
+/* Guidesidan: tabell, formulär och tack-ruta i samma stil som bloggen. */
+.b-text table { border-collapse: collapse; margin: 1em 0; width: 100%; font-size: 17px; }
+.b-text th, .b-text td { border: 2px solid var(--ink); padding: 10px 14px; text-align: left; }
+.b-text th { background: var(--cream-2); font-weight: 700; }
+.g-form { margin-top: 56px; padding: 32px; background: var(--blue); color: var(--cream); scroll-margin-top: 100px; }
+.g-form h2 { font: 800 28px/1.1 var(--display); font-stretch: 92%; margin-bottom: 10px; }
+.g-form form { display: grid; gap: 14px; margin-top: 20px; }
+.g-form label { display: grid; gap: 6px; font-weight: 600; font-size: 15px; }
+.g-form input:not([type=checkbox]) { padding: 12px 14px; border: 2px solid var(--ink); background: #fff8ea; color: var(--ink); font: inherit; border-radius: 0; }
+.g-form .g-check { display: flex; gap: 10px; align-items: flex-start; font-weight: 500; }
+.g-form .g-check input { margin-top: 4px; width: 18px; height: 18px; }
+.g-hp { position: absolute; left: -9999px; }
+.g-fel { background: var(--red); color: var(--ink); padding: 10px 14px; font-weight: 600; }
+.g-tack { margin-top: 20px; display: grid; gap: 14px; justify-items: start; }
+.g-liten { margin-top: 18px; font-size: 14px; opacity: .8; }
+[hidden] { display: none !important; }
+.g-form label { min-width: 0; }
+.g-form input:not([type=checkbox]) { width: 100%; box-sizing: border-box; }
+.b-text table { display: block; overflow-x: auto; }
