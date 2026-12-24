@@ -1,7 +1,7 @@
 ---
 titel: Ny hemsida eller laga den gamla?
 beskrivning: Ibland räcker det med några ändringar, ibland är det billigare att börja om. Så avgör du vad som lönar sig för din firma.
-datum: 2026-12-05
+datum: 2026-12-04
 kategori: Jämförelse
 ---
 Har du redan en hemsida är det inte självklart att du behöver en ny. Här är hur du avgör det.

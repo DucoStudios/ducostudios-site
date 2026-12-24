@@ -1,7 +1,7 @@
 ---
 titel: Vad ingår i 495 kronor i månaden, och vad kostar extra?
 beskrivning: Drift, säkerhet, baksidan och små ändringar ingår. Domän, e-post och större tillägg gör det inte. Här är hela listan.
-datum: 2026-11-22
+datum: 2026-11-23
 kategori: Pris
 ---
 En månadsavgift är bara bra om du vet vad du får för den. Här är exakt vad som ingår hos oss, och vad som inte gör det.

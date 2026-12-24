@@ -1,7 +1,7 @@
 ---
 titel: Vad händer med hemsidan om jag slutar betala?
 beskrivning: Domän, texter, bilder och själva sidan. Vem äger vad, och vad får du med dig om du vill byta? Så här fungerar det hos oss.
-datum: 2026-12-10
+datum: 2026-12-09
 kategori: Problem
 ---
 Det är en fråga fler borde ställa innan de köper en hemsida. Många upptäcker först när de vill byta att domänen står på någon annan, eller att sidan inte går att flytta.

@@ -1,7 +1,7 @@
 ---
 titel: Vad kostar det att ha en hemsida per år, allt inräknat?
 beskrivning: Domän, drift, e-post, ändringar och din egen tid. Här är de löpande kostnaderna för en hemsida, så att du kan jämföra på riktigt.
-datum: 2026-12-17
+datum: 2026-12-16
 kategori: Pris
 ---
 Engångspriset är det alla pratar om. Men en hemsida har också löpande kostnader, och det är där jämförelserna ofta haltar. Här är posterna du bör räkna med.

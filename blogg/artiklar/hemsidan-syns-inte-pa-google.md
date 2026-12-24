@@ -1,7 +1,7 @@
 ---
 titel: Min hemsida syns inte på Google. Varför?
 beskrivning: De vanligaste orsakerna till att en hantverkarsida inte syns, och vad du kan göra själv redan i dag. Det mesta är enklare än du tror.
-datum: 2026-11-28
+datum: 2026-11-27
 kategori: Problem
 ---
 Att sidan finns betyder inte att den syns. Här är de vanligaste orsakerna till att en hantverkarsida inte kommer upp när någon söker, ungefär i den ordning de brukar spela roll.

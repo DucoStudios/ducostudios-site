@@ -1,7 +1,7 @@
 ---
 titel: Hur lång tid tar det att få en hemsida, och hur mycket jobb blir det för mig?
 beskrivning: Från första samtalet till färdig sida, steg för steg. Och exakt vad vi behöver från dig, så att det inte blir ett projekt till på kvällarna.
-datum: 2026-12-23
+datum: 2026-12-22
 kategori: Problem
 ---
 Den vanligaste oron vi hör är inte priset. Det är tiden: "Jag hinner inte sitta med en hemsida." Här ser du hur lång tid det tar och hur lite du behöver göra.

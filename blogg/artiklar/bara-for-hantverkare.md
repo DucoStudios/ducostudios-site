@@ -1,7 +1,7 @@
 ---
 titel: Gör ni bara hemsidor åt hantverkare?
 beskrivning: Nej, men vi gör en sorts hemsida: fem sidor för småföretag som säljer en tjänst lokalt. Här är vilka företag det passar och vilka det inte passar.
-datum: 2026-12-24
+datum: 2026-12-23
 kategori: Ärligt
 ---
 Vi skriver mycket om hantverkare, eftersom många av dem vi pratar med är hantverkare. Men det är inte yrket som avgör om vi passar. Det är vad hemsidan ska göra.

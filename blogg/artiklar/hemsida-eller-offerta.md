@@ -1,7 +1,7 @@
 ---
 titel: Egen hemsida eller förmedlingstjänster som Offerta och Servicefinder?
 beskrivning: Förmedlingstjänster ger förfrågningar direkt, men du delar dem med andra firmor och betalar för dem. En egen sida tar längre tid men är din. Så väljer du.
-datum: 2026-12-19
+datum: 2026-12-17
 kategori: Jämförelse
 ---
 Många hantverkare får jobb via tjänster där privatpersoner lägger ut ett uppdrag och firmor svarar, till exempel Offerta, Servicefinder och Byggahus. Det fungerar för många. Frågan är om det ska vara den enda vägen in.

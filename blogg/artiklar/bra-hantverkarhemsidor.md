@@ -1,7 +1,7 @@
 ---
 titel: Vad de bästa hantverkarhemsidorna gör rätt
 beskrivning: Det är inte designen som skiljer en sida som ger jobb från en som inte gör det. Det är tio enkla saker som de bästa har gemensamt.
-datum: 2026-12-09
+datum: 2026-12-08
 kategori: Bäst i
 ---
 Vi tittar på många hantverkarsidor, både snygga och mindre snygga. De som ger förfrågningar har nästan alltid samma saker gemensamt, och få av dem har med design att göra.

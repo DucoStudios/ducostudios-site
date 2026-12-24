@@ -1,7 +1,7 @@
 ---
 titel: Så tar du bra bilder på jobben med mobilen
 beskrivning: Bilderna är hemsidans viktigaste innehåll, och det räcker med telefonen. Åtta enkla råd som gör stor skillnad.
-datum: 2026-12-12
+datum: 2026-12-11
 kategori: Tips
 ---
 Kunder vill se ditt jobb. Bra bilder från riktiga uppdrag säljer bättre än vilken text som helst, och du behöver ingen kamera. Det här gör skillnad.
