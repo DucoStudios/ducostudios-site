@@ -481,8 +481,10 @@ section { position: relative; }
 .om-bild img { display: block; width: 100%; height: auto; max-height: 640px; object-fit: cover; }
 .om-text .sec-title { margin: 14px 0 28px; }
 .om-text p:not(.sec-num) { font-size: clamp(17px, 1.4vw, 20px); line-height: 1.6; max-width: 620px; margin: 0 0 18px; }
-.om-tel { display: inline-flex; gap: 12px; align-items: center; margin-top: 14px; padding: 16px 26px; background: var(--red); color: var(--ink); font: 800 clamp(20px, 2vw, 26px)/1 var(--display); text-decoration: none; }
+.om-tel { display: inline-flex; gap: 12px; align-items: center; margin-top: 0; padding: 16px 26px; background: var(--red); color: var(--ink); font: 800 clamp(20px, 2vw, 26px)/1 var(--display); text-decoration: none; }
 .om-tel:hover { background: var(--cream); }
 .contact-tel { display: table; margin-top: 22px; }
-.om-meriter { list-style: none; display: flex; flex-wrap: wrap; gap: 8px; margin: 22px 0 8px; padding: 0; }
-.om-meriter li { border: 2px solid var(--cream); padding: 7px 12px; font-weight: 700; font-size: 14px; }
+.om-meriter { display: grid; grid-template-columns: 1fr 1fr; gap: 22px 28px; max-width: 620px; margin: 30px 0 34px; padding: 0; }
+.om-meriter div { border-top: 2px solid var(--cream); padding-top: 12px; margin: 0; }
+.om-meriter dt { font: 800 clamp(24px, 2.4vw, 32px)/1 var(--display); font-stretch: 95%; letter-spacing: -.02em; margin: 0 0 6px; }
+.om-meriter dd { margin: 0; font-size: 15px; line-height: 1.4; opacity: .85; }
