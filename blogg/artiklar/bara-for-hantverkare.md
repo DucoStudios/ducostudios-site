@@ -19,14 +19,19 @@ Vi gör hemsidor åt småföretag som säljer en tjänst och vill att kunder ska
 
 Texterna skriver vi efter ett samtal, så att de passar din bransch och inte låter som en mall.
 
+## Det här gör vi som tillägg
+
+Det finns saker som inte ingår i paketet men som vi gärna gör, till ett fast pris som du får innan vi börjar:
+
+- **Bokning med betalning,** till exempel för en frisörsalong med många stolar. Vi kopplar in ett riktigt bokningssystem och hjälper dig att välja det som passar.
+- **Fler sidor eller flera språk,** om du har många orter eller tjänster som behöver egna sidor.
+- **Logotyp och grafisk profil,** om du startar nytt eller vill ta ett omtag. David har arbetat 16 år på en varumärkesbyrå, så det är hemmaplan.
+
 ## När passar vi inte?
 
-- **Du behöver en webbutik** med många produkter, lager och frakt.
-- **Du behöver ett bokningssystem med betalning,** till exempel för en frisörsalong med många stolar. Då är ett riktigt bokningssystem bättre, och vi kan hjälpa dig välja.
-- **Du behöver många sidor eller flera språk.**
-- **Du vill ha ett helt nytt varumärke,** med logotyp och grafisk profil från grunden.
+- **Du behöver en webbutik** med många produkter, lager och frakt. Då är Shopify eller WooCommerce bättre, gärna tillsammans med någon som är specialiserad på e-handel.
 
-Då är en större byrå eller ett annat verktyg bättre, och vi säger det hellre direkt. Läs mer i [när du inte ska välja Duco Studios](https://ducostudios.com/blogg/nar-passar-vi-inte/).
+Vi säger det hellre direkt. Läs mer i [när du inte ska välja Duco Studios](https://ducostudios.com/blogg/nar-passar-vi-inte/).
 
 ## Säljer du kurser eller tar emot bokningar?
 

@@ -50,4 +50,4 @@ Det som gör att priset kan vara fast är att vi inte har möten i onödan. Vi b
 
 ## När ska du betala mer?
 
-Om du behöver en webbshop med hundratals produkter, flera språk eller ett helt nytt varumärke från grunden, då är vårt paket för litet. Läs [när vi inte passar dig](../nar-passar-vi-inte/) innan du bestämmer dig.
+Behöver du fler sidor, flera språk, bokning eller en ny logotyp gör vi det som tillägg till fast pris. Behöver du en webbshop med hundratals produkter är vårt paket fel val. Läs [när vi inte passar dig](../nar-passar-vi-inte/) innan du bestämmer dig.
