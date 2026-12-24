@@ -433,9 +433,9 @@ section { position: relative; }
 /* ---------- vad du får ---------- */
 .gets { padding: clamp(88px, 10vw, 150px) 0; background: var(--ink); }
 .spec { border-top: 2px solid var(--cream); }
-.spec > div { display: grid; grid-template-columns: repeat(12, 1fr); gap: 8px 24px; padding: clamp(20px, 2.4vw, 32px) 0; border-bottom: 1px solid var(--line-c); align-items: baseline; }
+.spec > div { display: grid; grid-template-columns: repeat(12, 1fr); gap: 8px 24px; padding: clamp(20px, 2.4vw, 32px) 0; border-bottom: 1px solid var(--line-c); align-items: start; }
 .spec dt { grid-column: 1 / span 5; font: 900 clamp(30px, 4vw, 58px)/1 var(--display); font-variation-settings: "wdth" 112; letter-spacing: -.03em; }
-.spec dd { grid-column: 7 / span 6; font-size: 19px; max-width: 600px; }
+.spec dd { grid-column: 7 / span 6; font-size: 19px; max-width: 600px; margin: 0; line-height: 1.5; padding-top: calc(clamp(30px, 4vw, 58px) * .12); }
 
 /* ---------- ett pris ---------- */
 .deal { display: grid; grid-template-columns: 6fr 3.4fr 3.4fr; border-top: 2px solid var(--cream); }
