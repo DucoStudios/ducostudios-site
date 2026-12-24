@@ -1,7 +1,7 @@
 ---
 titel: "Wix, frilansare eller byrå: vad passar en hantverksfirma?"
 beskrivning: En ärlig jämförelse av de tre vanligaste vägarna till en hemsida, med för- och nackdelar för var och en. Och var vi passar in.
-datum: 2026-12-10
+datum: 2026-11-30
 kategori: Jämförelse
 ---
 Det finns i grunden tre sätt att få en hemsida. Alla tre kan bli bra. Det som avgör är hur mycket tid du har, hur mycket du vill bestämma själv och vad du vill att sidan ska göra.

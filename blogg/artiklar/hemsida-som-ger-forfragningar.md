@@ -1,7 +1,7 @@
 ---
 titel: Sju saker som får en hantverkarsida att ge förfrågningar
 beskrivning: Det är sällan designen som avgör om någon hör av sig. Det är om de hittar svar på sina frågor och hur lätt det är att ta nästa steg.
-datum: 2026-12-10
+datum: 2026-12-03
 kategori: Bäst i
 ---
 De flesta hantverkarsidor ser okej ut. Ändå hör få av sig via dem. Skillnaden ligger nästan alltid i några enkla saker som du kan kontrollera på din egen sida redan i dag.

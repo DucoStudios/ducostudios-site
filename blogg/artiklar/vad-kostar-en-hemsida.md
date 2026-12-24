@@ -1,7 +1,7 @@
 ---
 titel: Vad kostar en hemsida för en hantverkare?
 beskrivning: Allt från några hundralappar i månaden till flera hundra tusen kronor. Här är vad som styr priset, vad du får på varje nivå och vad vi själva tar.
-datum: 2026-12-10
+datum: 2026-11-26
 kategori: Pris
 ---
 Det är den första frågan nästan alla ställer, och den som flest byråer undviker att svara på. Vi svarar rakt, även om det betyder att du ibland kommer fram till att du ska välja något annat än oss.

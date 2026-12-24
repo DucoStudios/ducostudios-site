@@ -148,7 +148,7 @@ const index = `<section class="b-topp">
 <p class="b-fraga">Saknar du en fråga? Mejla <a href="mailto:david@ducostudios.com?subject=Fr%C3%A5ga%20till%20bloggen">david@ducostudios.com</a>, så svarar vi här.</p></div></section>`;
 writeFileSync(join(BLOGG, 'index.html'), sida({ titel: 'Frågor och svar om hemsidor för småföretag | Duco Studios', beskrivning: 'Vad kostar en hemsida, vad ska den innehålla och vad händer om du slutar? Raka svar för hantverkare och småföretag.', kanon: `${SAJT}/blogg/`, upp: '../', innehall: index }));
 
-const urls = [`${SAJT}/`, `${SAJT}/blogg/`, ...publicerade.map(a => `${SAJT}/blogg/${a.slug}/`)];
+const urls = [`${SAJT}/`, `${SAJT}/hemsidekoll/`, `${SAJT}/blogg/`, ...publicerade.map(a => `${SAJT}/blogg/${a.slug}/`)];
 writeFileSync(join(ROT, 'sitemap.xml'), `<?xml version="1.0" encoding="UTF-8"?>\n<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">${urls.map(u => `<url><loc>${u}</loc></url>`).join('')}</urlset>\n`);
 
 console.log(`Byggde ${alla.length} artiklar (${publicerade.length} publicerade), blogg/index.html och sitemap.xml.`);

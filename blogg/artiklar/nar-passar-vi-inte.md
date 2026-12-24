@@ -1,7 +1,7 @@
 ---
 titel: När ska du inte välja Duco Studios?
 beskrivning: Vårt paket passar inte alla. Här är fem lägen där du gör bättre i att välja något annat, och vad vi i så fall rekommenderar.
-datum: 2026-12-10
+datum: 2026-12-07
 kategori: Problem
 ---
 Det är lättare att lita på någon som säger när de inte är rätt val. Så här ser det ut för oss.
