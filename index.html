@@ -3,11 +3,11 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
-<title>Duco Studios | Hemsidor för småföretag, med baksida och drift</title>
-<meta name="description" content="Skräddarsydd hemsida på fem sidor, egen baksida med kundlista och drift till fast pris. Du ser startsidan innan du betalar. Från studion bakom Ducovera och DucoBook.">
+<title>Duco Studios | Hemsida för hantverkare till fast pris, gratis skiss först</title>
+<meta name="description" content="Hemsida för hantverkare: fem sidor, formulär där kunden beskriver jobbet och en baksida där förfrågningarna samlas. 14 900 kr och 495 kr i månaden. Du ser startsidan innan du betalar.">
 <link rel="canonical" href="https://ducostudios.com/">
 <meta property="og:title" content="Duco Studios">
-<meta property="og:description" content="Hemsidan du slipper tänka på. Fem sidor, egen baksida och drift till fast pris.">
+<meta property="og:description" content="Hemsidan som svarar när du står på stegen. Fem sidor, egen baksida och drift till fast pris. Gratis skiss först.">
 <meta property="og:image" content="https://ducostudios.com/bilder/logo.png">
 <meta name="theme-color" content="#1737c4">
 <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Crect width='32' height='32' rx='6' fill='%231737c4'/%3E%3Crect x='17' y='6' width='9' height='9' fill='%23ff503c'/%3E%3Crect x='6' y='17' width='9' height='9' fill='%23fbf0dc'/%3E%3C/svg%3E">
@@ -15,7 +15,7 @@
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link href="https://fonts.googleapis.com/css2?family=Archivo:wdth,wght@62..125,500..900&family=Schibsted+Grotesk:wght@400;500;600;700&display=swap" rel="stylesheet">
 <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.2/css/all.min.css">
-<link rel="stylesheet" href="style.css?v=20261224c">
+<link rel="stylesheet" href="style.css?v=20261225a">
 </head>
 <body>
 
@@ -24,13 +24,16 @@
 <header class="nav" id="nav">
   <a class="nav-logo" href="#top" aria-label="Duco Studios, till toppen"><img src="bilder/logo.png" alt="Duco Studios" width="900" height="473"></a>
   <nav class="nav-links" aria-label="Huvudmeny">
-    <a href="#prova">Prova baksidan</a>
+    <a href="#exempel">Exempel</a>
     <a href="#ingar">Vad du får</a>
     <a href="#pris">Pris</a>
-    <a href="#plattformar">Våra plattformar</a>
-    <a href="blogg/">Frågor och svar</a>
+    <a href="#process">Så går det till</a>
+    <a href="#fragor">Frågor och svar</a>
   </nav>
-  <a class="nav-cta" href="#kontakt">Få en gratis skiss <span class="fa-solid fa-arrow-right" aria-hidden="true"></span></a>
+  <div class="nav-right">
+    <a class="nav-tel" href="tel:+46761746033"><span class="fa-solid fa-phone" aria-hidden="true"></span> 076-174 60 33</a>
+    <a class="nav-cta" href="#skiss" data-k="meny">Få en gratis skiss <span class="fa-solid fa-arrow-right" aria-hidden="true"></span></a>
+  </div>
 </header>
 
 <main id="innehall">
@@ -41,17 +44,24 @@
   <div class="hero-inner wrap">
     <p class="hero-kicker"><span class="sq" aria-hidden="true"></span>Hemsidor för hantverkare och småföretag</p>
     <h1 class="hero-title">
-      <span class="line">Hemsidan</span>
-      <span class="line">du slipper</span>
-      <span class="line">tänka <span class="own">på<i aria-hidden="true"></i></span></span>
+      <span class="line">Hemsidan som</span>
+      <span class="line">svarar när du</span>
+      <span class="line">står på <span class="own">stegen<i aria-hidden="true"></i></span></span>
     </h1>
     <div class="hero-foot">
-      <p class="hero-lede">Vi ritar, skriver och bygger fem sidor åt dig. Du får en enkel baksida där förfrågningarna samlas, och vi sköter drift och små ändringar. Startsidan får du se innan du betalar något.</p>
+      <p class="hero-lede">Kunden beskriver jobbet, skickar bilder och får svar direkt. Du har allt samlat när du kliver ner. Vi ritar, skriver och bygger sidan och sköter driften. Startsidan får du se innan du betalar något.</p>
       <div class="hero-actions">
-        <a class="btn btn-red" href="#kontakt">Få en gratis skiss <span class="fa-solid fa-arrow-right" aria-hidden="true"></span></a>
-        <a class="btn btn-line" href="hemsidekoll/">Gratis koll av din sida</a>
+        <a class="btn btn-red" href="#skiss" data-k="topp">Få en gratis skiss <span class="fa-solid fa-arrow-right" aria-hidden="true"></span></a>
+        <a class="btn btn-line" href="tel:+46761746033"><span class="fa-solid fa-phone" aria-hidden="true"></span> 076-174 60 33</a>
+        <a class="hero-alt" href="hemsidekoll/">Har du redan en hemsida? Få den kollad gratis <span class="fa-solid fa-arrow-right" aria-hidden="true"></span></a>
       </div>
     </div>
+    <dl class="hero-facts">
+      <div><dt>14 900 kr</dt><dd>en gång, fast pris exklusive moms</dd></div>
+      <div><dt>495 kr</dt><dd>i månaden, ingen bindningstid</dd></div>
+      <div><dt>Gratis skiss</dt><dd>du ser startsidan innan du betalar</dd></div>
+      <div><dt>Sju arbetsdagar</dt><dd>från att vi har allt material</dd></div>
+    </dl>
   </div>
   <div class="hero-ticker" aria-hidden="true">
     <div class="ticker-track">
@@ -61,12 +71,29 @@
   </div>
 </section>
 
+<!-- ============ EXEMPEL ============ -->
+<section class="ex" id="exempel">
+  <div class="wrap">
+    <div class="sec-head">
+      <p class="sec-num">01 / Exempel</p>
+      <h2 class="sec-title">Så kan en färdig sida se ut i kundens telefon</h2>
+      <p class="sec-lede">Exempelmåleriet är en påhittad firma, byggd i samma plattform som din sida hamnar i. Din ritas för just din firma, med era jobb och era bilder.</p>
+    </div>
+    <div class="ex-rad">
+      <figure class="ex-kort reveal"><div class="ex-ram"><span class="ex-tagg">Exempel</span><img src="bilder/exempel-start.jpg" alt="Exempelmåleriets startsida i mobilen: rubrik, kort text och knappen Beskriv ditt jobb" width="780" height="1600" loading="lazy"></div><figcaption><strong>Startsidan</strong>Vad ni gör, numret att ringa och en knapp som leder rakt till förfrågan.</figcaption></figure>
+      <figure class="ex-kort reveal"><div class="ex-ram"><span class="ex-tagg">Exempel</span><img src="bilder/exempel-jobb.jpg" alt="Sidan Utförda jobb i mobilen, med bild och kort text för varje jobb" width="780" height="1600" loading="lazy"></div><figcaption><strong>Utförda jobb</strong>Kunden ser vad ni har gjort. Bilder från mobilen räcker, och nya jobb lägger du in själv eller mejlar till oss.</figcaption></figure>
+      <figure class="ex-kort reveal"><div class="ex-ram"><span class="ex-tagg">Exempel</span><img src="bilder/exempel-kontakt.jpg" alt="Förfrågningsformuläret i mobilen: vad ska göras, namn, telefon och bilder" width="780" height="1600" loading="lazy"></div><figcaption><strong>Förfrågan</strong>Kunden beskriver jobbet och bifogar bilder, så att du vet vad det gäller innan du ringer upp.</figcaption></figure>
+      <p class="ex-arligt"><span class="sq" aria-hidden="true"></span>Det här paketet är nytt, så vi har inga kundsidor att visa upp än. Därför får du se din egen startsida innan du betalar något.</p>
+    </div>
+  </div>
+</section>
+
 <!-- ============ PROVA ============ -->
 <section class="try" id="prova">
   <div class="wrap">
     <div class="sec-head">
-      <p class="sec-num">01 / Prova själv</p>
-      <h2 class="sec-title">Prova att styra en hemsida från baksidan</h2>
+      <p class="sec-num">02 / Prova själv</p>
+      <h2 class="sec-title">Prova baksidan där förfrågningarna hamnar</h2>
       <p class="sec-lede">Byt rubrik och färg på den här påhittade målarfirman. Skicka sedan en förfrågan från telefonen och se var den landar.</p>
     </div>
     <div class="lab" id="lab">
@@ -112,6 +139,10 @@
       </div>
     </div>
     <p class="lab-foot">Det här är en demo. Inget du skriver sparas eller skickas.</p>
+    <div class="try-cta">
+      <p>Skissen du får är på samma sätt en riktig sida som du öppnar i telefonen, med din firmas namn och jobb.</p>
+      <a class="btn btn-red" href="#skiss" data-k="demo">Få en gratis skiss <span class="fa-solid fa-arrow-right" aria-hidden="true"></span></a>
+    </div>
   </div>
 </section>
 
@@ -119,7 +150,7 @@
 <section class="gets" id="ingar">
   <div class="wrap">
     <div class="sec-head">
-      <p class="sec-num">02 / Vad du får</p>
+      <p class="sec-num">03 / Vad du får</p>
       <h2 class="sec-title">Fem sidor, en baksida och någon som svarar</h2>
     </div>
     <dl class="spec">
@@ -136,53 +167,15 @@
 <section class="pricing" id="pris">
   <div class="wrap">
     <div class="sec-head">
-      <p class="sec-num">03 / Pris</p>
+      <p class="sec-num">04 / Pris</p>
       <h2 class="sec-title">Fast pris, och startsidan får du se först</h2>
     </div>
     <div class="deal">
       <div class="deal-a"><p class="price-n">Hela hemsidan</p><p class="price-v">14 900<span>kronor, en gång</span></p><p class="price-d">Hälften när vi börjar, hälften när sidan är klar.</p></div>
       <div class="deal-b"><p class="price-n">Drift, baksida och ändringar</p><p class="price-v">495<span>kronor i månaden</span></p><p class="price-d">Ingen bindningstid.</p></div>
-      <div class="deal-c"><p><strong>Skissen är gratis.</strong> Gillar du den inte är vi klara där.</p><p><strong>Pengarna tillbaka</strong> om du inte godkänner designen efter två ändringsrundor.</p><p><strong>Sju arbetsdagar</strong> från att vi har allt material.</p><a class="btn btn-red" href="#kontakt">Få en gratis skiss</a></div>
+      <div class="deal-c"><p><strong>Skissen är gratis.</strong> Gillar du den inte är vi klara där.</p><p><strong>Pengarna tillbaka</strong> om du inte godkänner designen efter två ändringsrundor.</p><p><strong>Sju arbetsdagar</strong> från att vi har allt material.</p><a class="btn btn-red" href="#skiss" data-k="pris">Få en gratis skiss</a></div>
     </div>
-    <p class="deal-foot">Priserna gäller företag och anges exklusive moms. Domänen köper du i ditt eget namn. En .se-adress kostar runt 200 till 300 kronor om året, och vi hjälper dig att köpa den.</p>
-  </div>
-</section>
-
-<!-- ============ PLATTFORMAR ============ -->
-<section class="products" id="plattformar">
-  <div class="wrap">
-    <div class="sec-head">
-      <p class="sec-num">04 / Våra plattformar</p>
-      <h2 class="sec-title">Samma studio bygger och driver Ducovera och DucoBook</h2>
-      <p class="sec-lede">Inloggning, betalningar, bokningar och mejl. Det vi lär oss i våra egna produkter använder vi när vi bygger åt dig.</p>
-    </div>
-  </div>
-  <div class="showcase">
-    <article class="case case-a reveal">
-      <a class="case-shot" href="https://ducovera.com" target="_blank" rel="noopener"><img src="bilder/ducovera.jpg" alt="Ducoveras startsida" width="1440" height="960"></a>
-      <div class="case-meta">
-        <p class="case-k">Kursplattform</p>
-        <h3>Ducovera</h3>
-        <p>För dig som vill sälja din kunskap som kurs. Kurser, deltagare, mejl och betalning på din egen adress.</p>
-        <a class="case-link" href="https://ducovera.com" target="_blank" rel="noopener">ducovera.com <span class="fa-solid fa-arrow-right" aria-hidden="true"></span></a>
-      </div>
-    </article>
-    <article class="case case-b reveal">
-      <a class="case-shot" href="https://ducobook.com" target="_blank" rel="noopener"><img src="bilder/ducobook.jpg" alt="DucoBooks startsida" width="1440" height="960"></a>
-      <div class="case-meta">
-        <p class="case-k">Bokningsplattform</p>
-        <h3>DucoBook</h3>
-        <p>För dig som hyr ut hus eller lägenhet. Gästerna bokar direkt, kalendern följer Airbnb och Booking.com, och du betalar en fast månadsavgift.</p>
-        <a class="case-link" href="https://ducobook.com" target="_blank" rel="noopener">ducobook.com <span class="fa-solid fa-arrow-right" aria-hidden="true"></span></a>
-      </div>
-    </article>
-  </div>
-  <div class="wrap">
-    <div class="channels reveal">
-      <p class="channels-h">Också från studion</p>
-      <a href="https://winnido.com" target="_blank" rel="noopener">Winnido<small>Läxan blir ett spel</small></a>
-      <a href="https://ducostudios.github.io/duco-demos/agentportalen/" target="_blank" rel="noopener">Agentportalen<small>Ett team AI-agenter i en portal</small></a>
-    </div>
+    <p class="deal-foot">Priserna gäller företag och anges exklusive moms. Domänen köper du i ditt eget namn. En .se-adress kostar runt 200 till 300 kronor om året, och vi hjälper dig att köpa den. <a href="blogg/vad-kostar-en-hemsida-per-ar/">Vad kostar hemsidan per år?</a> <a href="blogg/varfor-skiljer-sig-priset/">Varför skiljer sig priserna så mycket?</a></p>
   </div>
 </section>
 
@@ -217,6 +210,16 @@
       <a class="om-tel" href="tel:+46761746033"><span class="fa-solid fa-phone" aria-hidden="true"></span> 076-174 60 33</a>
     </div>
   </div>
+  <div class="wrap">
+    <div class="om-bevis" id="plattformar">
+      <div class="om-bevis-t">
+        <h3>Det här bygger och driver vi själva</h3>
+        <p>Inloggning, betalningar, bokningar och mejl. Det vi lär oss i våra egna plattformar använder vi när vi bygger åt dig.</p>
+      </div>
+      <a class="bevis" href="https://ducovera.com" target="_blank" rel="noopener"><span class="bevis-bild"><img src="bilder/ducovera.jpg" alt="Ducoveras startsida" width="1440" height="960" loading="lazy"></span><strong>Ducovera</strong><span>Kursplattform. Kurser, deltagare, mejl och betalning på din egen adress.</span></a>
+      <a class="bevis" href="https://ducobook.com" target="_blank" rel="noopener"><span class="bevis-bild"><img src="bilder/ducobook.jpg" alt="DucoBooks startsida" width="1440" height="960" loading="lazy"></span><strong>DucoBook</strong><span>Bokningsplattform för dig som hyr ut hus eller lägenhet.</span></a>
+    </div>
+  </div>
 </section>
 
 <!-- ============ FRÅGOR ============ -->
@@ -227,31 +230,53 @@
       <h2 class="sec-title">Det du undrar innan du bestämmer dig</h2>
       <p class="sec-lede">Raka svar, även när svaret är att du ska välja någon annan.</p>
     </div>
-    <ul class="faq-list">
-      <li><a href="blogg/vad-kostar-en-hemsida/"><span>Pris</span>Vad kostar en hemsida för en hantverkare?</a></li>
-      <li><a href="blogg/wix-eller-byra/"><span>Jämförelse</span>Wix, frilansare eller byrå: vad passar en hantverksfirma?</a></li>
-      <li><a href="blogg/nar-passar-vi-inte/"><span>Ärligt</span>När ska du inte välja Duco Studios?</a></li>
-      <li><a href="blogg/hemsida-som-ger-forfragningar/"><span>Tips</span>Sju saker som får en hantverkarsida att ge förfrågningar</a></li>
-      <li><a href="blogg/vad-hander-om-jag-slutar/"><span>Ägande</span>Vad händer med hemsidan om jag slutar betala?</a></li>
-    </ul>
+    <div class="qa">
+      <details><summary>Vad kostar det, allt som allt?<span class="fa-solid fa-plus" aria-hidden="true"></span></summary><div><p>14 900 kronor en gång och 495 kronor i månaden, exklusive moms. Hälften betalar du när vi börjar och hälften när sidan är klar. Domänen köper du i ditt eget namn. En .se-adress kostar runt 200 till 300 kronor om året.</p><a href="blogg/vad-kostar-en-hemsida-per-ar/">Hela räkningen per år <span class="fa-solid fa-arrow-right" aria-hidden="true"></span></a></div></details>
+      <details><summary>Vad händer om jag inte gillar skissen?<span class="fa-solid fa-plus" aria-hidden="true"></span></summary><div><p>Då är vi klara där, och det har inte kostat dig något. Går du vidare och ändå inte godkänner designen efter två ändringsrundor får du pengarna tillbaka.</p></div></details>
+      <details><summary>Hur mycket tid behöver jag lägga?<span class="fa-solid fa-plus" aria-hidden="true"></span></summary><div><p>Ungefär 20 minuter i telefon och några bilder från mobilen. Vi skriver texterna. Sidan är klar sju arbetsdagar från att vi har allt material.</p><a href="blogg/hur-lang-tid-tar-en-hemsida/">Hur lång tid tar en hemsida? <span class="fa-solid fa-arrow-right" aria-hidden="true"></span></a></div></details>
+      <details><summary>Är jag bunden om jag säger ja?<span class="fa-solid fa-plus" aria-hidden="true"></span></summary><div><p>Nej, det finns ingen bindningstid. Domänen, texterna och bilderna är dina, och slutar du får du med dig sidan.</p><a href="blogg/vad-hander-om-jag-slutar/">Vad händer om jag slutar betala? <span class="fa-solid fa-arrow-right" aria-hidden="true"></span></a></div></details>
+      <details><summary>Vi har redan Facebook. Räcker inte det?<span class="fa-solid fa-plus" aria-hidden="true"></span></summary><div><p>Facebook är bra som komplement. Men där tävlar du om uppmärksamheten med roliga klipp och reklam, och det är plattformen som bestämmer vem som ser dig. En egen hemsida är din, och den som letar efter en hantverkare hittar dig där.</p><a href="blogg/behover-jag-hemsida-om-jag-har-facebook/">Behöver jag en hemsida om jag har Facebook? <span class="fa-solid fa-arrow-right" aria-hidden="true"></span></a></div></details>
+      <details><summary>Lovar ni fler jobb eller en plats på Google?<span class="fa-solid fa-plus" aria-hidden="true"></span></summary><div><p>Nej. En bra hemsida gör att fler av dem som hittar dig hör av sig. Den gör inte att fler hittar dig över en natt. Vi sätter rätt rubriker och sidkarta och hjälper dig med Google-profilen, men vi lovar ingen placering och inget antal jobb.</p><a href="blogg/nar-passar-vi-inte/">När ska du inte välja oss? <span class="fa-solid fa-arrow-right" aria-hidden="true"></span></a></div></details>
+      <details><summary>Varför står det Frankrike längst ner på sidan?<span class="fa-solid fa-plus" aria-hidden="true"></span></summary><div><p>Jag som driver Duco Studios bor i Languedoc i södra Frankrike, och firman är registrerad där. Kunderna finns i Sverige, allt sker på svenska och du ringer ett svenskt nummer.</p></div></details>
+    </div>
     <a class="faq-all" href="blogg/">Alla frågor och svar <span class="fa-solid fa-arrow-right" aria-hidden="true"></span></a>
   </div>
 </section>
 
-<!-- ============ KONTAKT ============ -->
-<section class="contact" id="kontakt">
+<!-- ============ SKISS ============ -->
+<section class="contact" id="skiss">
+  <span id="kontakt"></span>
   <div class="wrap">
-    <p class="sec-num">08 / Kontakt</p>
+    <p class="sec-num">08 / Gratis skiss</p>
     <h2 class="contact-title">Vill du se din?</h2>
-    <p class="contact-lede">Ring, eller skriv vad firman heter och länka till sidan du har i dag, om det finns någon. Svarar jag inte ringer jag upp samma dag.</p>
-    <a class="contact-mail" href="mailto:david@ducostudios.com?subject=Projekt%20med%20Duco%20Studios">david@ducostudios.com</a>
-    <a class="contact-mail contact-tel" href="tel:+46761746033">076-174 60 33</a>
-    <div class="contact-quick" aria-label="Vanliga ärenden">
-      <a href="hemsidekoll/">Gratis hemsidekoll</a>
-      <a href="mailto:david@ducostudios.com?subject=Gratis%20skiss%20p%C3%A5%20hemsida">Gratis skiss</a>
-      <a href="mailto:david@ducostudios.com?subject=Webbapp%20eller%20kundportal">Webbapp eller kundportal</a>
-      <a href="https://ducovera.com" target="_blank" rel="noopener">Sälja kurser</a>
-      <a href="https://ducobook.com" target="_blank" rel="noopener">Ta emot bokningar</a>
+    <p class="contact-lede">Fyll i raderna så ringer jag upp. Efter ett samtal på tjugo minuter gör jag en startsida för just din firma, som du öppnar i telefonen. Den kostar ingenting, och gillar du den inte är vi klara där.</p>
+    <div class="skiss">
+      <div class="skiss-v">
+        <p class="skiss-ring">Hellre ringa direkt?</p>
+        <a class="contact-mail contact-tel" href="tel:+46761746033">076-174 60 33</a>
+        <p class="skiss-not">Svarar jag inte ringer jag upp samma dag. Det går också bra att mejla <a href="mailto:david@ducostudios.com?subject=Gratis%20skiss%20p%C3%A5%20hemsida">david@ducostudios.com</a>.</p>
+        <p class="skiss-not">Har du redan en hemsida? <a href="hemsidekoll/">Få den kollad gratis</a> först.</p>
+      </div>
+      <div class="skiss-h">
+        <form class="skiss-f" id="skissForm" novalidate>
+          <label>Firmans namn<input name="firma" autocomplete="organization" maxlength="120" required></label>
+          <label>Ditt namn<input name="namn" autocomplete="name" maxlength="120" required></label>
+          <div class="skiss-2">
+            <label>Telefon<input name="telefon" type="tel" inputmode="tel" autocomplete="tel" maxlength="40" required></label>
+            <label>E-post<input name="email" type="email" autocomplete="email" maxlength="200" required></label>
+          </div>
+          <label><span>Hemsida eller Facebook-sida i dag <small>(frivilligt)</small></span><input name="sajt" inputmode="url" autocomplete="url" maxlength="200" placeholder="dinfirma.se"></label>
+          <input class="skiss-hp" name="webbplats" tabindex="-1" autocomplete="off" aria-hidden="true">
+          <button class="btn btn-red" type="submit">Skicka, så ringer jag upp <span class="fa-solid fa-arrow-right" aria-hidden="true"></span></button>
+          <p class="skiss-fel" id="skissFel" role="alert" hidden></p>
+          <p class="skiss-liten">Uppgifterna används bara för att ta fram skissen och höra av mig om den. Vill du ta bort dem skriver du till david@ducostudios.com.</p>
+        </form>
+        <div class="skiss-tack" id="skissTack" hidden tabindex="-1">
+          <h3>Tack<span id="skissNamn"></span>.</h3>
+          <p>Jag ringer dig på <strong id="skissTel"></strong> för ett kort samtal om firman. Sedan gör jag skissen.</p>
+          <p>Vill du förbereda något? Plocka fram några bilder på jobb ni är nöjda med. Bilder från mobilen räcker.</p>
+        </div>
+      </div>
     </div>
   </div>
 </section>
@@ -262,16 +287,22 @@
   <div class="wrap foot-in">
     <img class="foot-logo" src="bilder/logo.png" alt="Duco Studios" width="900" height="473" loading="lazy">
     <div class="foot-cols">
-      <div><p class="foot-h">Hemsidor</p><a href="hemsidekoll/">Gratis hemsidekoll</a><a href="guide/">Guide: vad är sidan värd?</a><a href="#prova">Prova baksidan</a><a href="#ingar">Vad du får</a><a href="#pris">Pris</a><a href="#om">Om David</a><a href="#kontakt">Kontakt</a></div>
+      <div><p class="foot-h">Hemsidor</p><a href="#skiss" data-k="sidfot">Gratis skiss</a><a href="hemsidekoll/">Gratis hemsidekoll</a><a href="guide/">Guide: vad är sidan värd?</a><a href="#exempel">Exempel</a><a href="#prova">Prova baksidan</a><a href="#ingar">Vad du får</a><a href="#pris">Pris</a><a href="#om">Om David</a></div>
       <div><p class="foot-h">Plattformar</p><a href="https://ducovera.com" target="_blank" rel="noopener">Ducovera</a><a href="https://ducovera.com/bok/onlinekurs/" target="_blank" rel="noopener">Bok: Skapa din onlinekurs</a><a href="https://ducobook.com" target="_blank" rel="noopener">DucoBook</a><a href="https://winnido.com" target="_blank" rel="noopener">Winnido</a><a href="https://ducostudios.github.io/duco-demos/agentportalen/" target="_blank" rel="noopener">Agentportalen</a></div>
       <div><p class="foot-h">Frågor och svar</p><a href="blogg/vad-kostar-en-hemsida/">Vad kostar en hemsida?</a><a href="blogg/wix-eller-byra/">Wix, frilansare eller byrå?</a><a href="blogg/nar-passar-vi-inte/">När passar vi inte?</a><a href="blogg/">Alla frågor</a></div>
     </div>
   </div>
   <div class="wrap foot-legal">
-    <p>Duco Studios är nom commercial för David Bergqvist EI, SIREN 108 215 542, Languedoc, Frankrike.</p>
+    <p>Duco Studios är nom commercial för David Bergqvist EI, SIREN 108 215 542, Languedoc, Frankrike. Vi arbetar på svenska med kunder i Sverige.</p>
     <p>Tröttnat på att läsa? Stapla ett torn nere till höger.</p>
   </div>
 </footer>
+
+<!-- ============ RING ELLER SKISS, MOBIL ============ -->
+<div class="mrad" id="mrad" hidden>
+  <a href="tel:+46761746033"><span class="fa-solid fa-phone" aria-hidden="true"></span> Ring David</a>
+  <a class="mrad-r" href="#skiss" data-k="mobilrad">Gratis skiss <span class="fa-solid fa-arrow-right" aria-hidden="true"></span></a>
+</div>
 
 <!-- ============ STICKY SPEL ============ -->
 <aside class="game" id="game" data-open="false" aria-label="Spel: Stapla">
@@ -293,7 +324,7 @@
         <p class="go-msg" id="goMsg">Bra grund. Resten bygger vi.</p>
         <div class="go-actions">
           <button class="btn btn-red btn-s" id="gAgain">Spela igen</button>
-          <a class="btn btn-line btn-s" href="#kontakt" id="gTalk">Bygg på riktigt</a>
+          <a class="btn btn-line btn-s" href="#skiss" data-k="spel" id="gTalk">Bygg på riktigt</a>
         </div>
       </div>
     </div>
@@ -302,7 +333,8 @@
 </aside>
 
 <script src="app.js?v=20261224"></script>
-<script src="prova.js"></script>
+<script src="prova.js?v=20261225"></script>
+<script src="skiss.js?v=20261225"></script>
 <script src="spel.js"></script>
 </body>
 </html>
