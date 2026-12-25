@@ -42,3 +42,11 @@ body.b { background: var(--cream); color: var(--ink); }
 
 .b .foot { padding: 24px 0 48px; }
 .b .foot-legal { margin-top: 0; border-top: 0; color: var(--cream); }
+
+/* Branschsidor */
+.b-cta-tel { display: inline-flex; align-items: center; gap: 10px; margin: 22px 0 0 22px; font-weight: 700; text-decoration: none; }
+.b-cta-tel:hover { text-decoration: underline; }
+.b-yrken { list-style: none; display: flex; flex-wrap: wrap; gap: 10px; }
+.b-yrken a { display: block; padding: 12px 16px; border: 2px solid var(--ink); font-weight: 700; text-decoration: none; }
+.b-yrken a:hover { background: var(--ink); color: var(--cream); }
+@media (max-width: 640px) { .b-cta-tel { margin-left: 0; display: flex; justify-content: center; } }

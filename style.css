@@ -636,3 +636,10 @@ section { position: relative; }
   .skiss-f, .skiss-tack { box-shadow: 6px 6px 0 var(--blue); }
   .foot { padding-bottom: 140px; }
 }
+
+/* sidfoten har fyra spalter sedan branschsidorna kom till */
+.foot-cols { grid-template-columns: repeat(4, 1fr); }
+.foot-logo { grid-column: 1 / span 3; }
+.foot-cols { grid-column: 5 / span 8; }
+@media (max-width: 1000px) { .foot-logo, .foot-cols { grid-column: 1 / -1; } }
+@media (max-width: 640px) { .foot-cols { grid-template-columns: 1fr 1fr; } }
