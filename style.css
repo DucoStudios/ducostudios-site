@@ -836,3 +836,7 @@ section { position: relative; }
 .scr .s-f button { background: var(--hus); transition: background .25s var(--snap); } .scr .s-f button:hover { background: #1d2026; }
 .lab-foot a { color: inherit; font-weight: 700; }
 .ex-oppna { font-weight: 700; color: inherit; white-space: nowrap; text-decoration-thickness: 2px; text-underline-offset: 4px; }
+.riktig { margin-top: 40px; display: flex; flex-wrap: wrap; gap: 18px 32px; align-items: center; justify-content: space-between; background: var(--ink); color: var(--cream); padding: 26px 28px; box-shadow: 10px 10px 0 var(--blue); }
+.riktig strong { display: block; font: 900 clamp(22px, 2.2vw, 30px)/1.1 var(--display); margin-bottom: 6px; }
+.riktig span { opacity: .8; max-width: 560px; display: block; }
+.riktig + .lab-foot { margin-top: 22px; }
