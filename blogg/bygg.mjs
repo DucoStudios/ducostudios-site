@@ -10,6 +10,8 @@ const BLOGG = dirname(fileURLToPath(import.meta.url));
 const ROT = join(BLOGG, '..');
 const SAJT = 'https://ducostudios.com';
 
+// Sidtitel: företagsnamnet läggs till bara om titeln då ryms i sökresultatet (65 tecken).
+const sidtitel = t => (t.length + 15 <= 65 ? `${t} | Duco Studios` : t);
 const esc = s => s.replace(/&/g, '&amp;').replace(/</g, '&lt;').replace(/>/g, '&gt;').replace(/"/g, '&quot;');
 
 function lasArtikel(fil, mapp = join(BLOGG, 'artiklar'), krav = ['titel', 'beskrivning', 'datum', 'kategori']) {
@@ -141,7 +143,7 @@ ${andra.length ? `<section class="b-mer"><div class="b-wrap"><h2>Fler frågor vi
   const jsonld = { '@context': 'https://schema.org', '@type': 'BlogPosting', headline: a.titel, description: a.beskrivning, datePublished: a.datum, inLanguage: 'sv', author: { '@type': 'Person', name: 'David Bergqvist' }, publisher: { '@type': 'Organization', name: 'Duco Studios' }, mainEntityOfPage: kanon };
   const ut = join(BLOGG, a.slug);
   mkdirSync(ut, { recursive: true });
-  let html = sida({ titel: `${a.titel} | Duco Studios`, beskrivning: a.beskrivning, kanon, upp: '../../', innehall, jsonld, typ: 'article' });
+  let html = sida({ titel: sidtitel(a.sidtitel || a.titel), beskrivning: a.beskrivning, kanon, upp: '../../', innehall, jsonld, typ: 'article' });
   if (a.utkast) html = html.replace('<meta name="description"', '<meta name="robots" content="noindex">\n<meta name="description"');
   writeFileSync(join(ut, 'index.html'), html);
 }
@@ -182,7 +184,7 @@ ${b.html}
 <section class="b-mer"><div class="b-wrap"><h2>Fler yrken</h2><ul class="b-yrken">${andra.map(x => `<li><a href="../${x.slug}/">${esc(x.h1)}</a></li>`).join('')}<li><a href="../#exempel">Se en exempelsida</a></li></ul></div></section>`;
   const jsonld = { '@context': 'https://schema.org', '@type': 'Service', name: b.titel, description: b.beskrivning, serviceType: 'Webbdesign och drift av hemsida', areaServed: { '@type': 'Country', name: 'Sverige' }, provider: { '@type': 'ProfessionalService', name: 'Duco Studios', url: `${SAJT}/`, telephone: '+46761746033' }, url: kanon };
   mkdirSync(join(ROT, b.slug), { recursive: true });
-  writeFileSync(join(ROT, b.slug, 'index.html'), sida({ titel: `${b.titel} | Duco Studios`, beskrivning: b.beskrivning, kanon, upp: '../', innehall, jsonld }));
+  writeFileSync(join(ROT, b.slug, 'index.html'), sida({ titel: sidtitel(b.titel), beskrivning: b.beskrivning, kanon, upp: '../', innehall, jsonld }));
 }
 
 // Sitemap med senaste ändring: artiklarnas datum, övriga sidor dagens bygge.

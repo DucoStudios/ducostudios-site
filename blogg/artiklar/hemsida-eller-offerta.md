@@ -1,5 +1,6 @@
 ---
 titel: Egen hemsida eller förmedlingstjänster som Offerta och Servicefinder?
+sidtitel: Egen hemsida eller Offerta och Servicefinder?
 beskrivning: Förmedlingstjänster ger förfrågningar direkt, men du delar dem med andra firmor och betalar för dem. En egen sida tar längre tid men är din. Så väljer du.
 datum: 2026-12-17
 kategori: Jämförelse

@@ -80,7 +80,7 @@ const sida = `<!doctype html>
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
-<title>${esc(TITEL)} | Duco Studios</title>
+<title>${esc(TITEL)}</title>
 <meta name="description" content="Vad en hemsida gör för ett byggföretag, vad den inte gör, och en uträkning av vad den kostar mot vad ett jobb är värt.">
 <meta name="robots" content="noindex">
 <link rel="canonical" href="${SAJT}/guide/">

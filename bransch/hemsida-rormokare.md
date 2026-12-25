@@ -1,7 +1,7 @@
 ---
 titel: Hemsida för rörmokare och VVS-firmor
 h1: Hemsida för rörmokare och VVS-firmor
-beskrivning: En hemsida för VVS-firmor som skiljer det akuta från det planerade och tar emot förfrågningar med bilder. Fem sidor, baksida och drift till fast pris. Gratis skiss först.
+beskrivning: En hemsida för VVS-firmor som skiljer akuta jobb från planerade och tar emot förfrågningar med bilder. Fem sidor, baksida och drift till fast pris. Gratis skiss.
 yrke: VVS
 kod: rormokare
 ---
