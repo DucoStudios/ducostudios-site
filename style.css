@@ -817,3 +817,22 @@ section { position: relative; }
 }
 /* fasraden stämmer bara när stegen står fyra i bredd */
 @media (max-width: 1000px) { .faser { display: none; } }
+
+/* demo-telefonen: riktig startsida med foto (2026-12-25) */
+.s-bar b { display: inline-flex; align-items: center; gap: 8px; font: 800 16px/1 var(--display); letter-spacing: -.01em; }
+.s-bar b i { width: 9px; height: 9px; background: var(--hus); transform: rotate(45deg); transition: background .25s var(--snap); }
+.s-hero { position: relative; min-height: 330px; display: grid; align-items: end; color: #fff; background: #1d2026; }
+.s-hero img { position: absolute; inset: 0; width: 100%; height: 100%; object-fit: cover; object-position: 30% 50%; }
+.s-hero::after { content: ""; position: absolute; inset: 0; background: linear-gradient(180deg, rgba(10,16,13,0) 25%, rgba(10,16,13,.82) 100%); }
+.s-hero-t { position: relative; z-index: 1; padding: 18px; }
+.s-hero .s-led { display: inline-flex; align-items: center; gap: 7px; color: #fff; background: rgba(255,255,255,.16); backdrop-filter: blur(6px); padding: 5px 9px; font-size: 12px; margin-bottom: 10px; }
+.s-hero .s-led i { width: 7px; height: 7px; border-radius: 50%; background: #5fd07a; }
+.s-hero .s-led[hidden] { display: none; }
+.s-hero .s-h { font-size: 29px; line-height: 1.02; color: #fff; }
+.s-hero .s-t { color: #e8ebe8; font-size: 14px; }
+.s-ford { list-style: none; margin: 0; padding: 12px 18px; display: flex; gap: 14px; background: #f3efe7; font-size: 12px; font-weight: 700; }
+.s-ford li { display: flex; align-items: center; gap: 6px; } .s-ford li::before { content: ""; width: 6px; height: 6px; background: var(--hus); transition: background .25s var(--snap); }
+.scr .s-in { padding-top: 6px; } .scr .s-f { margin-top: 10px; }
+.scr .s-f button { background: var(--hus); transition: background .25s var(--snap); } .scr .s-f button:hover { background: #1d2026; }
+.lab-foot a { color: inherit; font-weight: 700; }
+.ex-oppna { font-weight: 700; color: inherit; white-space: nowrap; text-decoration-thickness: 2px; text-underline-offset: 4px; }
