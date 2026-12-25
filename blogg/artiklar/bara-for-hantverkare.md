@@ -14,7 +14,7 @@ Vi gör hemsidor åt småföretag som säljer en tjänst och vill att kunder ska
 
 - Fem sidor: start, tjänster, utförda jobb eller exempel, om oss och kontakt.
 - Ett formulär där kunden beskriver vad de vill ha och kan skicka bilder.
-- En baksida där du ändrar texter och bilder och ser vem som hört av sig.
+- Mina sidor där du ändrar texter och bilder och ser vem som hört av sig.
 - Drift, säkerhet och upp till 30 minuters ändringar i månaden.
 
 Texterna skriver vi efter ett samtal, så att de passar din bransch och inte låter som en mall.

@@ -28,4 +28,4 @@ Två offerter med samma svar på de här frågorna går att jämföra. Annars j�
 
 ## Var vi ligger
 
-Vi gör en sak: fem sidor för småföretag med färdigskrivna texter, en baksida och drift. Därför kan vi ta ett fast pris: 14 900 kronor i engångskostnad och 495 kronor i månaden, exklusive moms. Se hela uträkningen i [vad en hemsida kostar för en hantverkare](https://ducostudios.com/blogg/vad-kostar-en-hemsida/).
+Vi gör en sak: fem sidor för småföretag med färdigskrivna texter, Mina sidor och drift. Därför kan vi ta ett fast pris: 14 900 kronor i engångskostnad och 495 kronor i månaden, exklusive moms. Se hela uträkningen i [vad en hemsida kostar för en hantverkare](https://ducostudios.com/blogg/vad-kostar-en-hemsida/).

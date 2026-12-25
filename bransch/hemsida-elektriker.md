@@ -1,7 +1,7 @@
 ---
 titel: Hemsida för elektriker och elfirmor
 h1: Hemsida för elektriker
-beskrivning: En hemsida för elfirmor som visar vad ni gör, att ni är registrerade och hur kunden når er. Fem sidor, baksida och drift till fast pris. Gratis skiss först.
+beskrivning: En hemsida för elfirmor som visar vad ni gör, att ni är registrerade och hur kunden når er. Fem sidor, inloggning och drift till fast pris. Gratis skiss först.
 yrke: El
 kod: elektriker
 ---
@@ -24,6 +24,6 @@ Elarbeten är svåra att visa upp, men det går: en ny central med luckan öppen
 
 ## Pris och hur det går till
 
-14 900 kronor en gång och 495 kronor i månaden för drift, baksida och små ändringar, exklusive moms. Ingen bindningstid. Vi behöver 20 minuter i telefon och bilder från mobilen, och sidan är klar sju arbetsdagar från att vi har allt material. Startsidan får du se innan du betalar något.
+14 900 kronor en gång och 495 kronor i månaden för drift, Mina sidor och små ändringar, exklusive moms. Ingen bindningstid. Vi behöver 20 minuter i telefon och bilder från mobilen, och sidan är klar sju arbetsdagar från att vi har allt material. Startsidan får du se innan du betalar något.
 
 Vi lovar ingen placering på Google och inget antal jobb. Undrar du om det räcker med Facebook? Läs [behöver jag en hemsida om jag har Facebook](../blogg/behover-jag-hemsida-om-jag-har-facebook/).

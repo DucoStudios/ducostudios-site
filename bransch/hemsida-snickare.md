@@ -1,7 +1,7 @@
 ---
 titel: Hemsida för snickare och snickerifirmor
 h1: Hemsida för snickare
-beskrivning: En hemsida för snickare som visar utförda jobb och sorterar förfrågningarna åt dig. Fem sidor, baksida och drift till fast pris. Gratis skiss först.
+beskrivning: En hemsida för snickare som visar utförda jobb och sorterar förfrågningarna åt dig. Fem sidor, inloggning och drift till fast pris. Gratis skiss först.
 yrke: Snickeri
 kod: snickare
 ---
@@ -24,6 +24,6 @@ Ta en bild på platsen innan ni börjar och en när det är klart. Detaljer är 
 
 ## Pris och hur det går till
 
-14 900 kronor en gång och 495 kronor i månaden för drift, baksida och små ändringar, exklusive moms. Ingen bindningstid. Vi behöver 20 minuter i telefon och bilder från mobilen, och sidan är klar sju arbetsdagar från att vi har allt material. Startsidan får du se innan du betalar något.
+14 900 kronor en gång och 495 kronor i månaden för drift, Mina sidor och små ändringar, exklusive moms. Ingen bindningstid. Vi behöver 20 minuter i telefon och bilder från mobilen, och sidan är klar sju arbetsdagar från att vi har allt material. Startsidan får du se innan du betalar något.
 
 Vi lovar ingen placering på Google och inget antal jobb. Läs också [när du inte ska välja oss](../blogg/nar-passar-vi-inte/).

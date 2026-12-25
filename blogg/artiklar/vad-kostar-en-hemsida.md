@@ -40,10 +40,10 @@ Fråga särskilt efter tre saker: vem som skriver texterna, vad en ändring kost
 
 ## Vad vi tar, och varför
 
-Vi har ett fast pris eftersom vi gör samma sak varje gång: fem sidor (start, tjänster, utförda jobb, om oss och kontakt), ett formulär där kunden kan skicka bilder och en baksida där du ser alla förfrågningar.
+Vi har ett fast pris eftersom vi gör samma sak varje gång: fem sidor (start, tjänster, utförda jobb, om oss och kontakt), ett formulär där kunden kan skicka bilder och Mina sidor där du ser alla förfrågningar.
 
 - **14 900 kronor en gång.** Hälften när vi börjar, hälften när sidan är klar.
-- **495 kronor i månaden** för drift, baksida och upp till 30 minuters ändringar. Ingen bindningstid.
+- **495 kronor i månaden** för drift, Mina sidor och upp till 30 minuters ändringar. Ingen bindningstid.
 - **Skissen är gratis.** Du ser startsidan innan du betalar något.
 
 Det som gör att priset kan vara fast är att vi inte har möten i onödan. Vi behöver 20 minuter i telefon och bilder från din mobil.

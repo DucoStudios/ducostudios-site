@@ -17,7 +17,7 @@ Räkna med två till tre veckor från första samtalet till färdig sida, beroen
 2. **Skissen, några dagar.** Du får en riktig startsida att öppna i telefonen. Gillar du den inte är vi klara där, utan kostnad.
 3. **Bilderna.** Du skickar mobilbilder från jobb du är nöjd med, gärna några där du själv är med. Det här är steget som brukar ta längst tid, så börja gärna samla bilder redan nu.
 4. **Bygget, sju arbetsdagar.** När vi har allt material gör vi klart alla fem sidor, kopplar domänen och provar formuläret tillsammans med dig.
-5. **Klart.** Sidan är uppe. Behöver något ändras senare mejlar du eller gör ändringen själv på baksidan.
+5. **Klart.** Sidan är uppe. Behöver något ändras senare mejlar du eller gör ändringen själv på Mina sidor.
 
 ## Vad vi behöver från dig
 

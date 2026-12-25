@@ -1,7 +1,7 @@
 ---
 titel: Hemsida för takläggare och takfirmor
 h1: Hemsida för takläggare
-beskrivning: En hemsida för takfirmor som visar era tak och tar emot förfrågningar med bilder. Fem sidor, baksida och drift till fast pris. Gratis skiss först.
+beskrivning: En hemsida för takfirmor som visar era tak och tar emot förfrågningar med bilder. Fem sidor, inloggning och drift till fast pris. Gratis skiss först.
 yrke: Tak
 kod: taklaggare
 ---
@@ -24,6 +24,6 @@ Ta en bild från gatan innan ni börjar och en från samma ställe när taket ä
 
 ## Pris och hur det går till
 
-14 900 kronor en gång och 495 kronor i månaden för drift, baksida och små ändringar, exklusive moms. Ingen bindningstid. Vi behöver 20 minuter i telefon och bilder från mobilen, och sidan är klar sju arbetsdagar från att vi har allt material. Startsidan får du se innan du betalar något.
+14 900 kronor en gång och 495 kronor i månaden för drift, Mina sidor och små ändringar, exklusive moms. Ingen bindningstid. Vi behöver 20 minuter i telefon och bilder från mobilen, och sidan är klar sju arbetsdagar från att vi har allt material. Startsidan får du se innan du betalar något.
 
 Vi lovar ingen placering på Google och inget antal jobb. Läs gärna [varför priset på hemsidor skiljer sig så mycket](../blogg/varfor-skiljer-sig-priset/).

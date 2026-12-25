@@ -14,11 +14,11 @@ Det är en fråga fler borde ställa innan de köper en hemsida. Många upptäck
 
 ## Det här slutar fungera
 
-Baksidan, formuläret och driften är det du betalar 495 kronor i månaden för. Avslutar du det:
+Mina sidor, formuläret och driften är det du betalar 495 kronor i månaden för. Avslutar du det:
 
 - tar vi ner sidan från vår server efter att du fått filerna,
 - slutar formuläret att skicka förfrågningar till dig,
-- försvinner baksidan där förfrågningarna samlas. Du kan få en export av dem innan.
+- försvinner Mina sidor där förfrågningarna samlas. Du kan få en export av dem innan.
 
 ## Ingen bindningstid
 

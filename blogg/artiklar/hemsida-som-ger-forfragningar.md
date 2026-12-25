@@ -36,4 +36,4 @@ De flesta som letar efter en hantverkare gör det i telefonen. Telefonnumret ska
 
 ## Hur gör vi?
 
-Allt det här ingår när vi bygger en sida, och du kan [prova baksidan](../../#prova) där förfrågningarna landar. Vill du se hur din sida kunde se ut får du en gratis skiss.
+Allt det här ingår när vi bygger en sida, och du kan [prova Mina sidor](../../#prova) där förfrågningarna landar. Vill du se hur din sida kunde se ut får du en gratis skiss.

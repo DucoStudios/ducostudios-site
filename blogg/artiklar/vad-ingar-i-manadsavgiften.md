@@ -1,6 +1,6 @@
 ---
 titel: Vad ingår i 495 kronor i månaden, och vad kostar extra?
-beskrivning: Drift, säkerhet, baksidan och små ändringar ingår. Domän, e-post och större tillägg gör det inte. Här är hela listan.
+beskrivning: Drift, säkerhet, Mina sidor och små ändringar ingår. Domän, e-post och större tillägg gör det inte. Här är hela listan.
 datum: 2026-11-23
 kategori: Pris
 ---
@@ -10,7 +10,7 @@ En månadsavgift är bara bra om du vet vad du får för den. Här är exakt vad
 
 - **Driften.** Sidan ligger uppe, laddar snabbt och har säker anslutning, så att webbläsaren inte varnar.
 - **Uppdateringar och säkerhet.** Vi sköter det tekniska, så att du slipper tänka på det.
-- **Baksidan.** Där ändrar du texter och bilder och ser vem som har hört av sig via formuläret.
+- **Mina sidor.** Där ändrar du texter och bilder och ser vem som har hört av sig via formuläret.
 - **Små ändringar.** Upp till 30 minuter i månaden: byta en bild, lägga till ett utfört jobb, ändra öppettider eller ett telefonnummer. Mejla, så fixar vi det.
 - **Någon att fråga.** Undrar du något om sidan svarar vi, utan att någon timtaxa börjar ticka.
 

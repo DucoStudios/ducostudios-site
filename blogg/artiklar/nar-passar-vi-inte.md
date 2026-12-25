@@ -12,7 +12,7 @@ Vi bygger inte webbshoppar. Behöver du en butik med varukorg, lager och frakt �
 
 ## 2. Du vill ändra i sidan själv varje dag
 
-Baksidan låter dig byta texter och bilder och se dina förfrågningar. Den är gjord för att vara enkel, inte för att ge dig full kontroll över varje detalj. Vill du själv flytta block, bygga nya sidor och experimentera, passar en hemsidebyggare som Wix eller Squarespace dig bättre.
+På Mina sidor byter du texter och bilder och ser dina förfrågningar. Inloggningen är gjord för att vara enkel, inte för att ge dig full kontroll över varje detalj. Vill du själv flytta block, bygga nya sidor och experimentera, passar en hemsidebyggare som Wix eller Squarespace dig bättre.
 
 ## 3. Du vill att någon ska sköta din annonsering
 

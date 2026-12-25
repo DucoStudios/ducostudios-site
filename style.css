@@ -378,7 +378,7 @@ section { position: relative; }
 @media (max-width: 1000px) { .case { grid-column: 1 / -1; } .hero-title .line { white-space: normal; } }
 @media (max-width: 640px) { .hero-title { font-size: clamp(40px, 12.3vw, 54px); line-height: .92; } }
 
-/* ---------- prova baksidan (2026-12-09) ---------- */
+/* ---------- prova Mina sidor (2026-12-09) ---------- */
 .try { padding: clamp(88px, 10vw, 150px) 0; background: var(--cream); color: var(--ink); }
 .lab { display: grid; grid-template-columns: repeat(12, 1fr); gap: 24px; align-items: center; }
 .desk { grid-column: 1 / span 7; background: var(--ink); color: var(--cream); box-shadow: 12px 12px 0 var(--blue); min-height: 520px; }

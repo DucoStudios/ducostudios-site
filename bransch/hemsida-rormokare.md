@@ -1,7 +1,7 @@
 ---
 titel: Hemsida för rörmokare och VVS-firmor
 h1: Hemsida för rörmokare och VVS-firmor
-beskrivning: En hemsida för VVS-firmor som skiljer akuta jobb från planerade och tar emot förfrågningar med bilder. Fem sidor, baksida och drift till fast pris. Gratis skiss.
+beskrivning: Hemsida för VVS-firmor som skiljer akuta jobb från planerade och tar emot förfrågningar med bilder. Fem sidor, inloggning och drift till fast pris. Gratis skiss.
 yrke: VVS
 kod: rormokare
 ---
@@ -24,6 +24,6 @@ Färdiga badrum är lätta att visa upp. För resten räcker en prydlig installa
 
 ## Pris och hur det går till
 
-14 900 kronor en gång och 495 kronor i månaden för drift, baksida och små ändringar, exklusive moms. Ingen bindningstid. Vi behöver 20 minuter i telefon och bilder från mobilen, och sidan är klar sju arbetsdagar från att vi har allt material. Startsidan får du se innan du betalar något.
+14 900 kronor en gång och 495 kronor i månaden för drift, Mina sidor och små ändringar, exklusive moms. Ingen bindningstid. Vi behöver 20 minuter i telefon och bilder från mobilen, och sidan är klar sju arbetsdagar från att vi har allt material. Startsidan får du se innan du betalar något.
 
 Vi lovar ingen placering på Google och inget antal jobb. Läs också [vad som ingår i månadsavgiften](../blogg/vad-ingar-i-manadsavgiften/).

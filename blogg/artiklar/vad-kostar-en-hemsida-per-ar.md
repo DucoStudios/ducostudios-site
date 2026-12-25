@@ -20,7 +20,7 @@ Ungefär så här kan det se ut för en hantverksfirma, exklusive moms:
 
 - **Hemsidebyggare som Wix eller Hemsida24:** ungefär 2 000 till 4 500 kronor om året för abonnemanget, plus domän och din egen tid.
 - **Frilansare eller byrå med drift:** ofta några tusen kronor om året i drift, plus ändringar per timme.
-- **Duco Studios:** 495 kronor i månaden, alltså 5 940 kronor om året. Då ingår drift, säkerhet, baksidan och upp till 30 minuters ändringar i månaden. Domänen betalar du själv.
+- **Duco Studios:** 495 kronor i månaden, alltså 5 940 kronor om året. Då ingår drift, säkerhet, Mina sidor och upp till 30 minuters ändringar i månaden. Domänen betalar du själv.
 
 ## Vad ska du jämföra?
 

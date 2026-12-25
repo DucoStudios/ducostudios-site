@@ -36,7 +36,7 @@ Vi ligger mellan frilansaren och byrån. Vi gör en sak, hemsidor på fem sidor 
 - Vi skriver texterna efter ett samtal på 20 minuter.
 - Du ser startsidan innan du betalar något.
 - Sidan är klar sju arbetsdagar efter att vi har allt material.
-- Du får en baksida där förfrågningarna samlas.
+- Du får Mina sidor där förfrågningarna samlas.
 - Domänen, texterna och bilderna är dina.
 
 ## Så väljer du

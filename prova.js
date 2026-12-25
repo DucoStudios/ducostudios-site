@@ -1,4 +1,4 @@
-// Demon "Prova baksidan": allt sker i webbläsaren, inget sparas eller skickas.
+// Demon "Prova Mina sidor": allt sker i webbläsaren, inget sparas eller skickas.
 (() => {
   const $ = id => document.getElementById(id);
   const scr = document.querySelector('.scr');
@@ -35,9 +35,9 @@
     while ($('labLista').children.length > 5) $('labLista').lastElementChild.remove();
     $('labAntal').textContent = $('labLista').children.length;
     $('labAntal').classList.remove('ny'); void $('labAntal').offsetWidth; $('labAntal').classList.add('ny');
-    $('sJobb').value = ''; $('sOk').textContent = 'Tack! Förfrågan ligger nu på baksidan.';
+    $('sJobb').value = ''; $('sOk').textContent = 'Tack! Förfrågan ligger nu på Mina sidor.';
     visa('tabKund');
-    // I mobilen ligger baksidan ovanför telefonen: visa var förfrågan landade.
+    // I mobilen ligger Mina sidor ovanför telefonen: visa var förfrågan landade.
     if (innerWidth <= 1000) document.querySelector('.desk').scrollIntoView({ block: 'start' });
   });
 
