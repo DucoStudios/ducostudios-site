@@ -22,7 +22,7 @@
       if (!d.firma) return visaFel('Skriv vad firman heter.', f.firma);
       if (!d.namn) return visaFel('Skriv ditt namn, så vet jag vem jag ska fråga efter.', f.namn);
       if (d.telefon.replace(/\D/g, '').length < 7) return visaFel('Skriv numret jag ska ringa.', f.telefon);
-      if (!/^[^\s@]+@[^\s@]+\.[^\s@]{2,}$/.test(d.email)) return visaFel('Skriv en e-postadress, dit skickar jag länken till skissen.', f.email);
+      if (!/^[^\s@]+@[^\s@]+\.[^\s@]{2,}$/.test(d.email)) return visaFel('Skriv en e-postadress. Dit skickar jag länken till skissen.', f.email);
       const sajt = d.sajt ? doman(d.sajt) : '';
       const skicka = f.querySelector('button[type="submit"]'); skicka.disabled = true;
       try {

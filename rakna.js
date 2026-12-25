@@ -13,7 +13,7 @@
     const n = AR1 / v;
     const forsta = n <= 1
       ? `Första året kostar hemsidan ${kr(AR1)} kronor. Det är mindre än ett enda sådant jobb.`
-      : `Första året kostar hemsidan ${kr(AR1)} kronor. Det är lika mycket som ${n < 10 ? String(Math.ceil(n * 10) / 10).replace('.', ',') : Math.ceil(n)} sådana jobb.`;
+      : `Första året kostar hemsidan ${kr(AR1)} kronor. Det motsvarar ${n < 10 ? String(Math.ceil(n * 10) / 10).replace('.', ',') : Math.ceil(n)} sådana jobb.`;
     const sedan = AR / v;
     svar.textContent = forsta + ` Därefter ${kr(AR)} kronor om året, ${sedan < 1 ? `ungefär ${Math.max(1, Math.round(sedan * 100))} procent av ett jobb` : `som ${String(Math.ceil(sedan * 10) / 10).replace('.', ',')} jobb`}.`;
   };

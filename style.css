@@ -815,3 +815,5 @@ section { position: relative; }
   .sk-nar div { display: grid; grid-template-columns: 1fr 1fr; }
   .sk-nar span { padding: 10px 6px; font-size: 14px; }
 }
+/* fasraden stämmer bara när stegen står fyra i bredd */
+@media (max-width: 1000px) { .faser { display: none; } }
